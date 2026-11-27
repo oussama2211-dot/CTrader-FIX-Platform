@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\CTraderFIX.Core\CTraderFIX.Core.csproj" />
+    <ProjectReference Include="..\CTraderFIX.MarketData\CTraderFIX.MarketData.csproj" />
+    <ProjectReference Include="..\CTraderFIX.Infrastructure\CTraderFIX.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+</Project>

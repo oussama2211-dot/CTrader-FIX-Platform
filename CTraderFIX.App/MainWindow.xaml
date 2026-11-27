@@ -1,0 +1,71 @@
+﻿
+<Window x:Class="CTraderFIX.App.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="CTrader FIX Platform"
+        Height="600"
+        Width="900"
+        MinHeight="500"
+        MinWidth="750"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0"
+                   Text="cTrader FIX Connection"
+                   FontSize="24"
+                   FontWeight="Bold"
+                   Margin="0,0,0,20"/>
+
+        <Grid Grid.Row="1" Margin="0,0,0,20">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <TextBlock Grid.Row="0" Text="FIX Host:"
+                       VerticalAlignment="Center" Margin="0,5"/>
+            <TextBox x:Name="HostTextBox"
+                     Grid.Row="0" Grid.Column="1"
+                     Text="demo.ctraderapi.com"
+                     Margin="5"/>
+
+            <TextBlock Grid.Row="1" Text="Username:"
+                       VerticalAlignment="Center" Margin="0,5"/>
+            <TextBox x:Name="UsernameTextBox"
+                     Grid.Row="1" Grid.Column="1"
+                     Margin="5"/>
+
+            <TextBlock Grid.Row="2" Text="Password:"
+                       VerticalAlignment="Center" Margin="0,5"/>
+            <PasswordBox x:Name="PasswordInput"
+                         Grid.Row="2" Grid.Column="1"
+                         Margin="5"/>
+
+            <TextBlock Grid.Row="3" Text="Sender Comp ID:"
+                       VerticalAlignment="Center" Margin="0,5"/>
+            <TextBox x:Name="SenderCompIdTextBox"
+                     Grid.Row="3" Grid.Column="1"
+                     Margin="5"/>
+        </Grid>
+
+        <GroupBox Grid.Row="2" Header="Connection Logs">
+            <ListBox x:Name="LogsListBox"
+                     Margin="5"
+                     FontFamily="Consolas"/>
+        </GroupBox>
+
+    </Grid>
+</Window>

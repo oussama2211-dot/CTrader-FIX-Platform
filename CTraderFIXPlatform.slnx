@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CTraderFIX.App/CTraderFIX.App.csproj" />
+  <Project Path="CTraderFIX.Core/CTraderFIX.Core.csproj" />
+  <Project Path="CTraderFIX.Infrastructure/CTraderFIX.Infrastructure.csproj" />
+  <Project Path="CTraderFIX.MarketData/CTraderFIX.MarketData.csproj" />
+</Solution>

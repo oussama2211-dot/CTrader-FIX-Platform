@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "CTraderFIX.Infrastructure/1.0.0": {
+        "dependencies": {
+          "CTraderFIX.Core": "1.0.0"
+        },
+        "runtime": {
+          "CTraderFIX.Infrastructure.dll": {}
+        }
+      },
+      "CTraderFIX.Core/1.0.0": {
+        "runtime": {
+          "CTraderFIX.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CTraderFIX.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CTraderFIX.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

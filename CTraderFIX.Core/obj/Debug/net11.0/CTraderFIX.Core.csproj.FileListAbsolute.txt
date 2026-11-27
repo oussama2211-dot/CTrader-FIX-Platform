@@ -1,0 +1,12 @@
+D:\7\CTrader FIX Platform\CTraderFIX.Core\bin\Debug\net11.0\CTraderFIX.Core.deps.json
+D:\7\CTrader FIX Platform\CTraderFIX.Core\bin\Debug\net11.0\CTraderFIX.Core.dll
+D:\7\CTrader FIX Platform\CTraderFIX.Core\bin\Debug\net11.0\CTraderFIX.Core.pdb
+D:\7\CTrader FIX Platform\CTraderFIX.Core\obj\Debug\net11.0\CTraderFIX.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\7\CTrader FIX Platform\CTraderFIX.Core\obj\Debug\net11.0\CTraderFIX.Core.AssemblyInfoInputs.cache
+D:\7\CTrader FIX Platform\CTraderFIX.Core\obj\Debug\net11.0\CTraderFIX.Core.AssemblyInfo.cs
+D:\7\CTrader FIX Platform\CTraderFIX.Core\obj\Debug\net11.0\CTraderFIX.Core.csproj.CoreCompileInputs.cache
+D:\7\CTrader FIX Platform\CTraderFIX.Core\obj\Debug\net11.0\CTraderFIX.Core.dll
+D:\7\CTrader FIX Platform\CTraderFIX.Core\obj\Debug\net11.0\refint\CTraderFIX.Core.dll
+D:\7\CTrader FIX Platform\CTraderFIX.Core\obj\Debug\net11.0\CTraderFIX.Core.pdb
+D:\7\CTrader FIX Platform\CTraderFIX.Core\obj\Debug\net11.0\ref\CTraderFIX.Core.dll
+D:\7\CTrader FIX Platform\CTraderFIX.Core\obj\Debug\net11.0\CTraderF.8FD97278.Up2Date

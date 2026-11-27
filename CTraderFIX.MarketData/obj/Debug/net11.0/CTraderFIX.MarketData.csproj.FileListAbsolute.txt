@@ -1,0 +1,15 @@
+D:\7\CTrader FIX Platform\CTraderFIX.MarketData\bin\Debug\net11.0\CTraderFIX.MarketData.deps.json
+D:\7\CTrader FIX Platform\CTraderFIX.MarketData\bin\Debug\net11.0\CTraderFIX.MarketData.dll
+D:\7\CTrader FIX Platform\CTraderFIX.MarketData\bin\Debug\net11.0\CTraderFIX.MarketData.pdb
+D:\7\CTrader FIX Platform\CTraderFIX.MarketData\bin\Debug\net11.0\CTraderFIX.Core.dll
+D:\7\CTrader FIX Platform\CTraderFIX.MarketData\bin\Debug\net11.0\CTraderFIX.Core.pdb
+D:\7\CTrader FIX Platform\CTraderFIX.MarketData\obj\Debug\net11.0\CTraderFIX.MarketData.csproj.AssemblyReference.cache
+D:\7\CTrader FIX Platform\CTraderFIX.MarketData\obj\Debug\net11.0\CTraderFIX.MarketData.GeneratedMSBuildEditorConfig.editorconfig
+D:\7\CTrader FIX Platform\CTraderFIX.MarketData\obj\Debug\net11.0\CTraderFIX.MarketData.AssemblyInfoInputs.cache
+D:\7\CTrader FIX Platform\CTraderFIX.MarketData\obj\Debug\net11.0\CTraderFIX.MarketData.AssemblyInfo.cs
+D:\7\CTrader FIX Platform\CTraderFIX.MarketData\obj\Debug\net11.0\CTraderFIX.MarketData.csproj.CoreCompileInputs.cache
+D:\7\CTrader FIX Platform\CTraderFIX.MarketData\obj\Debug\net11.0\CTraderF.8E47CED7.Up2Date
+D:\7\CTrader FIX Platform\CTraderFIX.MarketData\obj\Debug\net11.0\CTraderFIX.MarketData.dll
+D:\7\CTrader FIX Platform\CTraderFIX.MarketData\obj\Debug\net11.0\refint\CTraderFIX.MarketData.dll
+D:\7\CTrader FIX Platform\CTraderFIX.MarketData\obj\Debug\net11.0\CTraderFIX.MarketData.pdb
+D:\7\CTrader FIX Platform\CTraderFIX.MarketData\obj\Debug\net11.0\ref\CTraderFIX.MarketData.dll

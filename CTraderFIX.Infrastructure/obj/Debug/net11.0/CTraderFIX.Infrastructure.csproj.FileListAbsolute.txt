@@ -1,0 +1,15 @@
+D:\7\CTrader FIX Platform\CTraderFIX.Infrastructure\bin\Debug\net11.0\CTraderFIX.Infrastructure.deps.json
+D:\7\CTrader FIX Platform\CTraderFIX.Infrastructure\bin\Debug\net11.0\CTraderFIX.Infrastructure.dll
+D:\7\CTrader FIX Platform\CTraderFIX.Infrastructure\bin\Debug\net11.0\CTraderFIX.Infrastructure.pdb
+D:\7\CTrader FIX Platform\CTraderFIX.Infrastructure\bin\Debug\net11.0\CTraderFIX.Core.dll
+D:\7\CTrader FIX Platform\CTraderFIX.Infrastructure\bin\Debug\net11.0\CTraderFIX.Core.pdb
+D:\7\CTrader FIX Platform\CTraderFIX.Infrastructure\obj\Debug\net11.0\CTraderFIX.Infrastructure.csproj.AssemblyReference.cache
+D:\7\CTrader FIX Platform\CTraderFIX.Infrastructure\obj\Debug\net11.0\CTraderFIX.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\7\CTrader FIX Platform\CTraderFIX.Infrastructure\obj\Debug\net11.0\CTraderFIX.Infrastructure.AssemblyInfoInputs.cache
+D:\7\CTrader FIX Platform\CTraderFIX.Infrastructure\obj\Debug\net11.0\CTraderFIX.Infrastructure.AssemblyInfo.cs
+D:\7\CTrader FIX Platform\CTraderFIX.Infrastructure\obj\Debug\net11.0\CTraderFIX.Infrastructure.csproj.CoreCompileInputs.cache
+D:\7\CTrader FIX Platform\CTraderFIX.Infrastructure\obj\Debug\net11.0\CTraderF.65ABECCA.Up2Date
+D:\7\CTrader FIX Platform\CTraderFIX.Infrastructure\obj\Debug\net11.0\CTraderFIX.Infrastructure.dll
+D:\7\CTrader FIX Platform\CTraderFIX.Infrastructure\obj\Debug\net11.0\refint\CTraderFIX.Infrastructure.dll
+D:\7\CTrader FIX Platform\CTraderFIX.Infrastructure\obj\Debug\net11.0\CTraderFIX.Infrastructure.pdb
+D:\7\CTrader FIX Platform\CTraderFIX.Infrastructure\obj\Debug\net11.0\ref\CTraderFIX.Infrastructure.dll
